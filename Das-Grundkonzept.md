@@ -11,7 +11,7 @@ bereitstellt.
 
 Einzelne Screens enthalten Controls & können einen Background sowie eine Größe besitzen.
 Die Positionierung von Controls erfolgt relativ zum aktiven Screen.
-Ein Screen kann außerdem ein Overlay sein, dies hat zur Folge dass, wenn der Screen nicht das ganze Fenster einnimmt,
+Ein Screen kann außerdem ein Overlay sein, dies hat zur Folge, dass, wenn der Screen nicht das ganze Fenster einnimmt,
 darunter liegende Screens ebenfalls gerendert werden.
 
 Ein Control kann entweder eigenständig dargestellt werden,
