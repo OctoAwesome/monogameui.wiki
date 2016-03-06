@@ -1,9 +1,8 @@
-###Container
+###Containers
 * ContainerControl
 * ContentControl
 * StackPanel
 * ScrollContainer
-* StackPanel
 * Panel
 * (TabPage / TabControl)
 * Grid
