@@ -1,5 +1,3 @@
-# Grundkonzept
-
 Das gesamte Framework basiert auf dem Ansatz von Screens & Controls.
 Ein Screen stellt eine Seite dar, in welcher verschiedene Controls liegen können.   
 
