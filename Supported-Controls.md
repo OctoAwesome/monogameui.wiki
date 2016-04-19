@@ -4,7 +4,7 @@
 * StackPanel
 * ScrollContainer
 * Panel
-* (TabPage / TabControl)
+* TabPage / TabControl
 * Grid
 
 ###Widgets
