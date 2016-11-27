@@ -17,3 +17,6 @@ darunter liegende Screens ebenfalls gerendert werden.
 ###Controls
 Ein Control kann entweder eigenständig dargestellt werden,
 oder weitere Controls enthalten und sich um deren Positionierung kümmern.
+
+###Skins & Styles
+Skins schaffen ein einheitliches Design in der gesmaten Applikation und übernehmen die Gestaltung aller Elemente eines Typs. Styles sind ähnlich, werden aber benannt und müssen bei der Erstellung von Controls explizit als Parameter übergeben werden.
